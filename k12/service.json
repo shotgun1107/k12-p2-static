@@ -1,1 +1,29 @@
-{"schema":1,"service_id":"p2-static","runtime":{"profile":"static","command":[],"port":8080,"memory_mib":128,"cpu":1,"pids":32},"data":{"kind":"none"},"health":{"path":"/healthz","version_path":"/version"},"read":{"logs":true,"metrics":true}}
+{
+  "schema": 1,
+  "service_id": "p2-static",
+  "runtime": {
+    "profile": "static",
+    "command": [],
+    "port": 8080,
+    "memory_mib": 128,
+    "cpu": 1,
+    "pids": 32
+  },
+  "data": {
+    "kind": "none"
+  },
+  "health": {
+    "path": "/healthz",
+    "version_path": "/version"
+  },
+  "read": {
+    "logs": true,
+    "metrics": true
+  },
+  "domains": [
+    {
+      "kind": "sub",
+      "name": "p2-static.kimimrom.com"
+    }
+  ]
+}
